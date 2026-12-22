@@ -10,7 +10,7 @@ description: ブランチ・worktreeの命名規則。「ブランチ作って�
 ## Prefix
 
 - Linearのissue対応 → `XXX-YYY/`（例: `FIL-11/`）
-- Git issueの対応 → `issue-XXX/`（例: `issue-42/`）
+- GitHub issueの対応 → `issue-XXX/`（例: `issue-42/`）
 - それ以外 → 対応内容に応じて使い分ける
   - 機能の対応なら、`add-friend/`や`edit-movie/`などをつける
   - 一般的な場合は`refactor/` `bugfix/` などを使う
