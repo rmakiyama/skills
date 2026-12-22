@@ -17,7 +17,8 @@ As Claude Code plugins:
 /plugin install <plugin>@rmakiyama
 ```
 
-As standalone skills (Claude Code, Cursor, Codex, Gemini CLI, and others):
+As standalone skills (Claude Code, Cursor, Codex, Gemini CLI, and others),
+using GitHub CLI 2.90.0 or later:
 
 ```
 # a single skill
@@ -26,7 +27,7 @@ gh skill install rmakiyama/skills productivity/imakita3 --agent claude-code --sc
 # every skill in this repository
 gh skill install rmakiyama/skills --all --agent claude-code --scope user
 
-# list what is available
+# pick from a list interactively
 gh skill install rmakiyama/skills
 ```
 
