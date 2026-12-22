@@ -17,6 +17,12 @@ As Claude Code plugins:
 /plugin install <plugin>@rmakiyama
 ```
 
+To update an installed plugin, run this in your shell:
+
+```
+claude plugin update <plugin>@rmakiyama
+```
+
 As standalone skills (Claude Code, Cursor, Codex, Gemini CLI, and others),
 using GitHub CLI 2.90.0 or later:
 
