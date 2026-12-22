@@ -24,3 +24,8 @@ description: ブランチ・worktreeの命名規則。「ブランチ作って�
   - 悪い例: `FIL-11`、`FIL-11/fix`
 - 区切り文字はハイフン(`-`)
 - 全体の長さの最大は目安50文字程度
+
+## Worktree
+
+- `EnterWorktree`で新しく作ったworktreeのブランチ名は`worktree-<name>`になり、`/`は`+`に置き換わる
+  - 作成した直後に`git branch -m <prefix>/<説明>`で規則どおりの名前に変える
